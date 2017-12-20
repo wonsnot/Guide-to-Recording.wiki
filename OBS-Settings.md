@@ -2,28 +2,28 @@ Below you will find screenshots of my OBS settings that give me the best recordi
 
 Main Screen
 
-![Main Window](https://imgur.com/k2RRkkf)
+![Main Window](https://i.imgur.com/k2RRkkf.png)
 
 Advanced Audio
 
-![Advanced Audio](https://imgur.com/WstEyS1)
+![Advanced Audio](https://i.imgur.com/WstEyS1.png)
 
 Audio Sources
 
-![Audio Sources](https://imgur.com/ivpEvlH)
+![Audio Sources](https://i.imgur.com/ivpEvlH.png)
 
 Video Main Tab
 
-![Video Main](https://imgur.com/yOCrlfD)
+![Video Main](https://i.imgur.com/yOCrlfD.png)
 
 Streaming Tab
 
-![Streaming](https://imgur.com/JE8Pcsc)
+![Streaming](https://i.imgur.com/JE8Pcsc.png)
 
 Recording Tab
 
-![Recording Tab](https://imgur.com/AkGLFFw)
+![Recording Tab](https://i.imgur.com/AkGLFFw.png)
 
 Handy Hotkeys
 
-![Hotkeys](https://imgur.com/QEtAMCv)
+![Hotkeys](https://i.imgur.com/QEtAMCv.png)
